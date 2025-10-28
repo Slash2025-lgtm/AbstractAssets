@@ -69,10 +69,12 @@ public class House extends Asset {
         int i = 0;
         while (i < squareFoot) {
             value += amount;
+            i++;
         }
         i = 0;
         while (i < lotSize) {
             value += 0.25;
+            i++;
         }
 
         return value;
