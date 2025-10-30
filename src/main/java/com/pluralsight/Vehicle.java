@@ -37,7 +37,25 @@ public class Vehicle extends Asset {
 
     @Override
     public double getValue() {
-        return 0;
+        int currentYear = 2025;
+        int carAge = currentYear - this.year;
+        double cost = this.getOriginalCost();
+
+        if (carAge >= 3) {
+            cost *= .97; //Minus 3%
+        } else if (carAge <= 6) {
+            cost *= .94; //Minus 6%
+        } else if (carAge <= 10) {
+            cost *= .92; //Minus 8%
+        } else {
+            cost = 1000;
+        }
+
+        if (this.odometer > 100000 && !this.makeModel.contains("Honda") && !this.makeModel.contains("Toyota")) {
+            cost *= .75;
+        }
+
+        return cost;
     }
 
     @Override
