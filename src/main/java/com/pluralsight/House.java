@@ -82,6 +82,11 @@ public class House extends Asset {
 
     @Override
     public String toString() {
-        return "House at " + address;
+
+        return "Address:  " + address +
+                "\nCondition: " + condition +
+                "\nSquare Foot: " + squareFoot +
+                "\nLot Size: " + lotSize +
+                "\nOriginal Cost: " + getOriginalCost() + "\n";
     }
 }

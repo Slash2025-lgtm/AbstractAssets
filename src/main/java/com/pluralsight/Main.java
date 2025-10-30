@@ -5,6 +5,7 @@ import java.util.ArrayList;
 import java.util.Scanner;
 
 public class Main {
+
     public static void main(String[] args) {
         while (true) {
             display();
@@ -59,8 +60,6 @@ public class Main {
                 }
             }
         }
-
-        System.out.println();
     }
 }
 

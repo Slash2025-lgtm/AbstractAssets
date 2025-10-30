@@ -60,7 +60,9 @@ public class Vehicle extends Asset {
 
     @Override
     public String toString() {
-        return "Vehicle: " +
-                year + " " + makeModel;
+        return "Year: " + year +
+                "\nMake Model: " + makeModel +
+                "\nDate: " + getDateAcquired() +
+                "\nOriginal Cost: " + getOriginalCost() + "\n";
     }
 }

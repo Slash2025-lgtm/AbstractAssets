@@ -1,6 +1,6 @@
 package com.pluralsight;
 
-public class Asset extends Loader {
+public abstract class Asset extends Loader {
     private String description, dateAcquired;
     private double originalCost;
 
