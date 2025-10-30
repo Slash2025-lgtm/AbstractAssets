@@ -8,7 +8,7 @@ public class Loader {
 
     public ArrayList<Asset> loadAssets(String key) {
         try {
-            FileReader fileReader = new FileReader("src/main/resources/" +  key + ".csv");
+            FileReader fileReader = new FileReader("src/main/resources/" + key + ".csv");
             BufferedReader bufReader = new BufferedReader(fileReader);
 
             String input;

@@ -43,7 +43,6 @@ public abstract class Asset extends Loader {
         return "Asset{" +
                 "description='" + description + '\'' +
                 ", dateAcquired='" + dateAcquired + '\'' +
-                ", originalCost=" + originalCost +
-                '}';
+                ", originalCost=" + originalCost;
     }
 }

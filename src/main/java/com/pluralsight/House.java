@@ -76,7 +76,6 @@ public class House extends Asset {
             value += 0.25;
             i++;
         }
-
         return value;
     }
 

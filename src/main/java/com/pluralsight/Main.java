@@ -1,5 +1,4 @@
 package com.pluralsight;
-import com.pluralsight.Loader;
 
 import java.util.ArrayList;
 import java.util.Scanner;

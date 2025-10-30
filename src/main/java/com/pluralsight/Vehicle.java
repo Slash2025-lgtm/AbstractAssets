@@ -9,6 +9,7 @@ public class Vehicle extends Asset {
         this.makeModel = makeModel;
         this.year = year;
         this.odometer = odometer;
+
     }
 
     public String getMakeModel() {
